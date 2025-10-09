@@ -131,7 +131,6 @@ class PortariaPesagem:
                     f'- Transportadora: {self.transportadora_ia}\n'
                     f'- Item: {self.item_ia}\n'
                     f'- Peso Liquido: {self.peso_liquido_ia}\n\n')
-                # self.message.UnRead = False
 
                 continue
 
@@ -139,7 +138,6 @@ class PortariaPesagem:
                 print('aquiii', e)
                 self.tele.telegram_bot(f"erro ao processar o arquivo {arquivo}, verifique os padroes do PDF",
                                        self.token, self.chat_id_rpa)
-                # self.message.UnRead = False
                 continue
 
     def salvar_no_banco_ia(self, cod, placa, veic_cavalo, transportadora, emissor, item, data_hr_inici, pesagem_inic,
